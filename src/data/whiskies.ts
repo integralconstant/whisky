@@ -2,6 +2,7 @@ import type { Whisky } from "./types";
 import { laphroaigIan12UsWhiskies } from "./whiskies-laphroaig-ian-1-2-us.ts";
 import { laphroaigIanUsWhiskies } from "./whiskies-laphroaig-ian-us.ts";
 import { laphroaig10OneLWhiskies } from "./whiskies-laphroaig-10-1l.ts";
+import { laphroaigDecReleases } from "./whiskies-laphroaig-dec-releases.ts";
 import { laphroaigQaCaskWhiskies } from "./whiskies-laphroaig-qa-cask.ts";
 import { laphroaig2728UsWhiskies } from "./whiskies-laphroaig-27-28-us.ts";
 import { laphroaigLore750Whiskies } from "./whiskies-laphroaig-lore-750.ts";
@@ -877,6 +878,7 @@ export const whiskies: Whisky[] = [
   ...laphroaigIanUsWhiskies,
   ...laphroaig10OneLWhiskies,
   ...laphroaigQaCaskWhiskies,
+  ...laphroaigDecReleases,
 ].map((item) => ({
   ...enrichWhiskyFlavors(item),
   ...(dailyshotPrices[item.id]

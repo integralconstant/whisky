@@ -2564,6 +2564,15 @@
     "downloadedUrl": "https://d1e2y5wc27crnp.cloudfront.net/media/core/product/thumbnail/5e159d29-a315-4f36-8c62-41663c15858d.webp",
     "checkedAt": "2026-09-19T12:34:14.430Z"
   },
+  "laphroaig-10-40-1l": {
+    "path": "/images/whisky-laphroaig-10-40-1l.webp",
+    "imageUrl": "https://changiairport.scene7.com/is/image/changiairport/mp00689840-1-laphroaig-1746671430455?%242x%24=",
+    "sourceUrl": "https://www.heinemann.com.au/en/global/laphroaig/laphroaig-10y-40vol-1l/p/000000000000012710/",
+    "productName": "Laphroaig 10 Year Old 40% 1L",
+    "note": "Actual bottle and carton reviewed: Laphroaig 10 Year Old 1L. The exact Changi product page confirms 1000ml and 40%; it is not the 700ml 40% or 750ml 43% market bottle.",
+    "downloadedUrl": "https://changiairport.scene7.com/is/image/changiairport/mp00689840-1-laphroaig-1746671430455?%242x%24=",
+    "checkedAt": "2026-12-01T02:55:55.896Z"
+  },
   "laphroaig-10-43-700": {
     "path": "/images/whisky-laphroaig-10-43-700.webp",
     "imageUrl": "https://d1e2y5wc27crnp.cloudfront.net/media/core/product/thumbnail/4c6e8802-131f-4c4d-8807-5ef8cc30fb09.webp",
@@ -2735,6 +2744,24 @@
     "downloadedUrl": "https://www.abbeywhisky.com/cdn/shop/products/laphroaig-10-year-old-cask-strength-batch-009-web_1598x2400.jpg?v=1602553483&width=600",
     "checkedAt": "2026-10-14T00:31:47.517Z"
   },
+  "laphroaig-10-cask-strength-green-stripe": {
+    "path": "/images/whisky-laphroaig-10-cask-strength-green-stripe.webp",
+    "imageUrl": "https://img.thewhiskyexchange.com/330/lrgob.10yov21.jpg?v=20261120",
+    "sourceUrl": "https://www.thewhiskyexchange.com/p/19705/laphroaig-10-year-old-cask-strength",
+    "productName": "Laphroaig 10 Year Old Cask Strength Green Stripe 57.3% 700ml",
+    "note": "Actual green-stripe, unnumbered Original Cask Strength bottle. Retail lot gives 57.3%, 70cl. Exact bottling date unconfirmed.",
+    "downloadedUrl": "https://img.thewhiskyexchange.com/330/lrgob.10yov21.jpg?v=20261120",
+    "checkedAt": "2026-12-01T03:00:07.184Z"
+  },
+  "laphroaig-10-cask-strength-red-stripe": {
+    "path": "/images/whisky-laphroaig-10-cask-strength-red-stripe.webp",
+    "imageUrl": "https://www.just-whisky.co.uk/media/image/lot/laphroaig_10_years_old_original_cask_strength_red_stripe_2000s_2813654_341227.webp",
+    "sourceUrl": "https://www.just-whisky.co.uk/product/laphroaig-10-years-old-original-cask-strength-red-stripe-2000s-1509758",
+    "productName": "Laphroaig 10 Year Old Cask Strength Red Stripe 55.7% 700ml",
+    "note": "Actual red-stripe auction bottle shows unnumbered Original Cask Strength, 10 years, 55.7% and 70cl.",
+    "downloadedUrl": "https://www.just-whisky.co.uk/media/image/lot/laphroaig_10_years_old_original_cask_strength_red_stripe_2000s_2813654_341227.webp",
+    "checkedAt": "2026-12-01T03:00:10.080Z"
+  },
   "laphroaig-10-sherry": {
     "path": "/images/whisky-laphroaig-10-sherry.webp",
     "imageUrl": "https://d1e2y5wc27crnp.cloudfront.net/media/core/product/thumbnail/682a65ee-4a1c-40b8-a0bf-fa74967ba751.webp",
@@ -2807,6 +2834,15 @@
     "downloadedUrl": "https://img.thewhiskyexchange.com/900/lrgob.16yov1.jpg",
     "checkedAt": "2026-11-11T14:57:55.211Z"
   },
+  "laphroaig-17-feis-ile-2004-4299": {
+    "path": "/images/whisky-laphroaig-17-feis-ile-2004-4299.jpg",
+    "imageUrl": "https://d3suvtcq00dftb.cloudfront.net/images/6340a903d60844b5c0668ae94bee7449-large.jpg",
+    "sourceUrl": "https://www.scotchwhiskyauctions.com/auctions/223-the-174th-auction/847279-laphroaig-1987-17-year-old-feis-ile-2004/",
+    "productName": "Laphroaig 17 Year Old 1987 Feis Ile 2004 Cask 4299 700ml",
+    "note": "Actual Islay Festival 2004 bottle shows 17 years. Auction specs and the distillery certificate confirm 55.2%, 70cl and cask 4299.",
+    "downloadedUrl": "https://d3suvtcq00dftb.cloudfront.net/images/6340a903d60844b5c0668ae94bee7449-large.jpg",
+    "checkedAt": "2026-12-01T03:00:08.812Z"
+  },
   "laphroaig-18-2024-relaunch": {
     "path": "/images/whisky-laphroaig-18-2024-relaunch.webp",
     "imageUrl": "https://www.laphroaig.com/sites/default/files/styles/original/public/2024-06/Laphroaig_18_YO_Front_Trasnparent.png.webp?itok=adTvm99M",
@@ -2834,6 +2870,24 @@
     "downloadedUrl": "https://www.laphroaig.com/sites/default/files/styles/original/public/2024-06/1815_front_png.png.webp?itok=ROcuYAqS",
     "checkedAt": "2026-11-09T00:17:04.158Z"
   },
+  "laphroaig-2011-team-2026-5943": {
+    "path": "/images/whisky-laphroaig-2011-team-2026-5943.webp",
+    "imageUrl": "https://www.theraremalt.com/cdn/shop/files/DSC_0801.jpg?v=1789542104&width=1100",
+    "sourceUrl": "https://www.theraremalt.com/products/laphroaig-14-year-old-2011-amontillado-selected-by-laphroaig-team-cask-5943",
+    "productName": "Laphroaig 2011 Team Release 2/2026 Amontillado Cask 5943 700ml",
+    "note": "Retailer's actual bottle shows 2011, 2/2026, cask 5943, 56.6% and 700ml. The label omits a stated age.",
+    "downloadedUrl": "https://www.theraremalt.com/cdn/shop/files/DSC_0801.jpg?v=1789542104&width=600",
+    "checkedAt": "2026-12-01T03:00:08.734Z"
+  },
+  "laphroaig-2012-feis-ile-2026-802": {
+    "path": "/images/whisky-laphroaig-2012-feis-ile-2026-802.jpg",
+    "imageUrl": "https://www.whiskyhammer.com/uploads/images/products/large/1781533422IMG_0297.jpg",
+    "sourceUrl": "https://www.whiskyhammer.com/item/253706/Laphroaig/Laphroaig---2012-Single-Cask-802-Feis-Ile-2026.html",
+    "productName": "Laphroaig 2012 Feis Ile 2026 Single Cask 802 700ml",
+    "note": "Auction bottle shows 2012, cask 802, 700ml, 58.8% and 250 bottles. The label omits a stated age.",
+    "downloadedUrl": "https://www.whiskyhammer.com/uploads/images/products/large/1781533422IMG_0297.jpg",
+    "checkedAt": "2026-12-01T03:00:08.377Z"
+  },
   "laphroaig-21-fol-2015": {
     "path": "/images/whisky-laphroaig-21-fol-2015.webp",
     "imageUrl": "https://media.whisky.auction/1200/219965_0.jpg",
@@ -2842,6 +2896,15 @@
     "note": "실물 라벨21년·35cl·48.4%·FoL21YearsOfFriendship1994-2015 확인. 일부리뷰48.5%를 라벨과 혼동하지 않음.",
     "downloadedUrl": "https://media.whisky.auction/1200/219965_0.jpg",
     "checkedAt": "2026-11-11T14:55:12.859Z"
+  },
+  "laphroaig-25-allen-chen-5124": {
+    "path": "/images/whisky-laphroaig-25-allen-chen-5124.jpg",
+    "imageUrl": "https://assets.whiskyauctioneer.com/styles/xlarge_1_1/s3/5013592-001.JPG?itok=nQJfkZQA",
+    "sourceUrl": "https://whiskyauctioneer.com/learn/explore-whisky/bottles/laphroaig-25-year-old-bespoke-cask-selected-allen-chen",
+    "productName": "Laphroaig 25 Year Old 2017 Allen Chen Selection Cask 5124 700ml",
+    "note": "Auction bottle shows warehouse 07, stow 331, level 001, cask 5124, 2017, 25 years, 54.2% and 700ml.",
+    "downloadedUrl": "https://assets.whiskyauctioneer.com/styles/xlarge_1_1/s3/5013592-001.JPG?itok=nQJfkZQA",
+    "checkedAt": "2026-12-01T03:00:09.235Z"
   },
   "laphroaig-25-bessie-williamson-story": {
     "path": "/images/whisky-laphroaig-25-bessie-williamson-story.webp",
@@ -2878,6 +2941,15 @@
     "note": "병과 검은 상자의 2011 Edition 표기,25년·48.6%·70cl를 확인했습니다. 2016년48.6%와 구분합니다.",
     "downloadedUrl": "https://img.thewhiskyexchange.com/900/lrgob.25yov1.jpg",
     "checkedAt": "2026-11-10T05:44:36.583Z"
+  },
+  "laphroaig-25-cask-strength-2012": {
+    "path": "/images/whisky-laphroaig-25-cask-strength-2012.webp",
+    "imageUrl": "https://thecentralwhisky.com/cdn/shop/files/FullSizeRender_c0e09157-7424-4b01-80ed-16f0c3c85b96.jpg?v=1693384584&width=1445",
+    "sourceUrl": "https://thecentralwhisky.com/products/laphroaig-25-year-old-cask-strength-edition-single-malt-scotch-whisky-2012-release",
+    "productName": "Laphroaig 25 Year Old Cask Strength 2012 Edition 46.7% 700ml",
+    "note": "Actual label shows 2012 Edition, 25 years, Cask Strength, 46.7% and 70cl.",
+    "downloadedUrl": "https://thecentralwhisky.com/cdn/shop/files/FullSizeRender_c0e09157-7424-4b01-80ed-16f0c3c85b96.jpg?v=1693384584&width=600",
+    "checkedAt": "2026-12-01T03:00:07.872Z"
   },
   "laphroaig-25-cask-strength-2013": {
     "path": "/images/whisky-laphroaig-25-cask-strength-2013.webp",
@@ -2996,6 +3068,15 @@
     "downloadedUrl": "https://www.passionforwhisky.com/138686-large_default/laphroaig-25-years-old-bottling.jpg",
     "checkedAt": "2026-11-11T01:12:25.636Z"
   },
+  "laphroaig-27-1980-sherry": {
+    "path": "/images/whisky-laphroaig-27-1980-sherry.webp",
+    "imageUrl": "https://img.thewhiskyexchange.com/330/lrgob.1980.jpg?v=20261019",
+    "sourceUrl": "https://www.thewhiskyexchange.com/p/7223/laphroaig-1980-27-year-old-sherry-cask",
+    "productName": "Laphroaig 27 Year Old 1980 Oloroso Sherry Cask 2007 700ml",
+    "note": "Actual general-release bottle shows 1980, 27 years, 57.4% and 70cl. The 972-bottle release is distinct from 2017's 27-year release.",
+    "downloadedUrl": "https://img.thewhiskyexchange.com/330/lrgob.1980.jpg?v=20261019",
+    "checkedAt": "2026-12-01T03:00:07.755Z"
+  },
   "laphroaig-27-2017": {
     "path": "/images/whisky-laphroaig-27-2017.webp",
     "imageUrl": "https://img.thewhiskyexchange.com/900/lrgob.27yo.jpg",
@@ -3077,6 +3158,15 @@
     "downloadedUrl": "https://media.whisky.auction/1200/134596_0.jpg",
     "checkedAt": "2026-11-11T06:08:50.622Z"
   },
+  "laphroaig-31-1974-sherry": {
+    "path": "/images/whisky-laphroaig-31-1974-sherry.webp",
+    "imageUrl": "https://img.thewhiskyexchange.com/900/lrgob.1974.jpg?v=202407241",
+    "sourceUrl": "https://www.thewhiskyexchange.com/p/3402/laphroaig-1974-31-year-old-sherry-cask",
+    "productName": "Laphroaig 31 Year Old 1974 Sherry Cask 2005 700ml",
+    "note": "Actual label shows 1974, 31 years, 49.7%, 70cl and Robert Hicks sherry wood selection.",
+    "downloadedUrl": "https://img.thewhiskyexchange.com/900/lrgob.1974.jpg?v=202407241",
+    "checkedAt": "2026-12-01T03:00:07.385Z"
+  },
   "laphroaig-32-2015": {
     "path": "/images/whisky-laphroaig-32-2015.webp",
     "imageUrl": "https://media.whisky.auction/1200/135107_0.jpg",
@@ -3094,6 +3184,15 @@
     "note": "실물 라벨32년·MAY2015·750mL·46.7%·CASKSTRENGTH 확인. 기존46.6%700ml와 별도 사양.",
     "downloadedUrl": "https://media.whisky.auction/1200/176062_0.jpg",
     "checkedAt": "2026-11-11T06:32:49.033Z"
+  },
+  "laphroaig-40-1960-vintage-reserve": {
+    "path": "/images/whisky-laphroaig-40-1960-vintage-reserve.webp",
+    "imageUrl": "https://img.thewhiskyexchange.com/330/lrgob.1960.jpg?v=202407241",
+    "sourceUrl": "https://www.thewhiskyexchange.com/p/3401/laphroaig-1960-40-year-old",
+    "productName": "Laphroaig 40 Year Old 1960 Vintage Reserve 2001 700ml",
+    "note": "Actual UK Vintage Reserve label shows 1960 and natural cask strength. The linked 70cl product and Allied Domecq launch confirm 42.4%.",
+    "downloadedUrl": "https://img.thewhiskyexchange.com/330/lrgob.1960.jpg?v=202407241",
+    "checkedAt": "2026-12-01T03:00:07.571Z"
   },
   "laphroaig-an-cuan-mor": {
     "path": "/images/whisky-laphroaig-an-cuan-mor.jpg",
@@ -3373,6 +3472,15 @@
     "note": "공식 실물 라벨 Friendship#2·캐스크5·192병·50.8%·700ml 확인.",
     "downloadedUrl": "https://www.laphroaig.com/sites/default/files/styles/original/public/2026-10/MAIN%20%2855%29.png.webp?itok=rrTozmfS",
     "checkedAt": "2026-11-11T06:26:52.142Z"
+  },
+  "laphroaig-friendship-cask-3": {
+    "path": "/images/whisky-laphroaig-friendship-cask-3.webp",
+    "imageUrl": "https://www.laphroaig.com/sites/default/files/styles/original/public/2026-11/Single%20Cask%203%20Front.png.webp?itok=1AKCBPZv",
+    "sourceUrl": "https://www.laphroaig.com/en-gb/whiskies/friendship-single-cask-3-last-of-three",
+    "productName": "Laphroaig Friendship Cask 3 12 Year Old Cask 823 700ml",
+    "note": "Producer bottle shows 12 years, Friendship 3, cask 823, 700ml and 57.67%. Allocation opened 18 November 2026.",
+    "downloadedUrl": "https://www.laphroaig.com/sites/default/files/styles/original/public/2026-11/Single%20Cask%203%20Front.png.webp?itok=1AKCBPZv",
+    "checkedAt": "2026-12-01T03:00:07.572Z"
   },
   "laphroaig-ian-hunter-book-1": {
     "path": "/images/whisky-laphroaig-ian-hunter-book-1.webp",

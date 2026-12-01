@@ -5,8 +5,8 @@
   "purpose": "Finish the Laphroaig catalogue, including identifiable releases and batches, before starting another distillery. This inventory is research evidence, not runtime catalogue data.",
   "coverageWarning": "Official online ranges are incomplete historical inventories. Do not infer that missing years, discontinued bottlings, single casks or independent bottlings do not exist. Retail offers, photos and tasting information still require release-specific verification before runtime integration.",
   "runtimeSnapshot": {
-    "checkedAt": "2026-11-12T12:45:59.089Z",
-    "rawCount": 119,
+    "checkedAt": "2026-12-01T02:56:31.718Z",
+    "rawCount": 120,
     "expressions": [
       "Laphroaig 10 Year Old",
       "Laphroaig Quarter Cask",
@@ -126,6 +126,7 @@
       "Laphroaig 33 Year Old Ian Hunter Book 3 Source Protector 750ml",
       "Laphroaig 34 Year Old Ian Hunter Book 4 Malt Master 750ml",
       "Laphroaig 34 Year Old Ian Hunter Book 5 Enduring Spirit 750ml",
+      "Laphroaig 10 Year Old 40% 1L",
       "Laphroaig QA Cask 1L"
     ],
     "note": "Includes November 9 additions. Register all identifiable expressions with real photographs, including products absent from Dailyshot; show Dailyshot prices only when verified. Inventory remains in progress."
@@ -1008,6 +1009,12 @@
       "status": "integrated",
       "runtimeId": "laphroaig-qa-cask-1l",
       "integrationRecord": "laphroaig-qa-cask-integration.json"
+    },
+    {
+      "name": "Laphroaig 10 Year Old 40% 1L",
+      "status": "integrated",
+      "runtimeId": "laphroaig-10-40-1l",
+      "integrationRecord": "laphroaig-10-1l-integration.json"
     }
   ],
   "unresolvedResearchScopes": [

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-12T12:45:53.601Z",
-  "catalogCount": 574,
-  "processedCount": 574,
+  "generatedAt": "2026-12-01T02:56:16.809Z",
+  "catalogCount": 575,
+  "processedCount": 575,
   "matchedCount": 341,
   "pricedCount": 323,
   "scope": "Dailyshot in-stock domestic store listings (service_type=1), before coupons, same product and volume",
@@ -7135,6 +7135,54 @@
           "url": "https://api.dailyshot.co/item-sellers/?item_id=554074&page=1&page_size=100&service_type=1&ordering=price&include_sold_out=0&group_same_price=0",
           "checkedAt": "2026-09-13T08:08:18.524Z",
           "count": 90
+        }
+      ]
+    },
+    "laphroaig-10-40-1l": {
+      "status": "no-exact-match",
+      "name": "라프로익 10년 40% 1L",
+      "inspected": [
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 33866,
+          "name": "와일드 터키 101 750ml",
+          "englishName": "Wild Turkey 101 750ml",
+          "volume": "750ml",
+          "abv": "50.5%"
+        },
+        {
+          "topProductId": 5637,
+          "name": "와일드 터키 101 1L",
+          "englishName": "Wild Turkey 101 1L",
+          "volume": "1000ml",
+          "abv": "50.5%"
+        },
+        {
+          "topProductId": 4850,
+          "name": "조니워커 블랙 1L",
+          "englishName": "Johnnie Walker Black 1L",
+          "volume": "1000ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 8574,
+          "name": "포 로지스 스트레이트 버번 1L",
+          "englishName": "Four Roses Straight Bourbon 1L",
+          "volume": "1000ml",
+          "abv": "40%"
         }
       ]
     },
