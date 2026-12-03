@@ -7,6 +7,15 @@ export function catalogVolumeMatches(item, actualVolumeMl) {
   return volumes.every((volume) => volume === actualVolumeMl);
 }
 
+// Some sellers use a different bottling under an otherwise exact product page.
+export function sellerAgeAndAbvMatch(item, offer) {
+  const label = `${offer.name || ""} ${offer.name_tag || ""}`;
+  const ages = [...label.matchAll(/(?<![\d.])(\d{1,2})\s*(?:년|yo\b|years?\b)/gi)];
+  const strengths = [...label.matchAll(/(?<![\d.])(\d{2}(?:\.\d+)?)\s*(?:%|도)/g)];
+  return ages.every((match) => Number(match[1]) === item.age) &&
+    strengths.every((match) => Math.abs(Number(match[1]) - item.abv) < 0.01);
+}
+
 export function approvedAbvMatches(item, mapping, actualLabel) {
   if (mapping.sellerRelease) {
     const release = mapping.sellerRelease;

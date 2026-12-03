@@ -454,6 +454,20 @@
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
+  "laphroaig-10-cask-strength-green-stripe": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2010%EB%85%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%20%EC%8A%A4%ED%8A%B8%EB%A0%9D%EC%8A%A4%20%EA%B7%B8%EB%A6%B0%20%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%2057.3%25",
+    "productName": "라프로익 10년 캐스크 스트렝스 그린 스트라이프 57.3%",
+    "checkedAt": "2026-12-03T00:55:17.004Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-10-cask-strength-red-stripe": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2010%EB%85%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%20%EC%8A%A4%ED%8A%B8%EB%A0%9D%EC%8A%A4%20%EB%A0%88%EB%93%9C%20%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%2055.7%25",
+    "productName": "라프로익 10년 캐스크 스트렝스 레드 스트라이프 55.7%",
+    "checkedAt": "2026-12-03T00:55:31.502Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-10-sherry-750": {
     "url": "https://dailyshot.co/m/item/6477",
     "productName": "라프로익 10년 셰리 오크 피니시(구형) 750ml",
@@ -503,6 +517,13 @@
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
+  "laphroaig-17-feis-ile-2004-4299": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2017%EB%85%84%201987%20%ED%8E%98%EC%8A%A4%20%EC%9D%BC%EB%A0%88%202004%20%EC%BA%90%EC%8A%A4%ED%81%AC%204299",
+    "productName": "라프로익 17년 1987 페스 일레 2004 캐스크 4299",
+    "checkedAt": "2026-12-03T00:55:45.935Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-18-2024-relaunch": {
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2018%EB%85%84%202024%20%EB%A6%AC%EB%9F%B0%EC%B9%98",
     "productName": "라프로익 18년 2024 리런치",
@@ -524,10 +545,31 @@
     "scope": "exact-product",
     "note": "동일 제품·도수·용량을 확인한 데일리샷 상품입니다."
   },
+  "laphroaig-2011-team-2026-5943": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202011%20%ED%8C%80%20%EB%A6%B4%EB%A6%AC%EC%A6%88%202%2F2026%20%EC%95%84%EB%AA%AC%ED%8B%B0%EC%95%BC%EB%8F%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%205943",
+    "productName": "라프로익 2011 팀 릴리즈 2/2026 아몬티야도 캐스크 5943",
+    "checkedAt": "2026-12-03T00:55:53.505Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-2012-feis-ile-2026-802": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202012%20%ED%8E%98%EC%8A%A4%20%EC%9D%BC%EB%A0%88%202026%20%EC%8B%B1%EA%B8%80%20%EC%BA%90%EC%8A%A4%ED%81%AC%20802",
+    "productName": "라프로익 2012 페스 일레 2026 싱글 캐스크 802",
+    "checkedAt": "2026-12-03T00:55:50.998Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-21-fol-2015": {
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2021%EB%85%84%20FoL%2021%EC%A3%BC%EB%85%84%202015%20350ml",
     "productName": "라프로익 21년 FoL 21주년 2015 350ml",
     "checkedAt": "2026-11-11T14:55:13.668Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-25-allen-chen-5124": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2025%EB%85%84%202017%20%EC%95%A8%EB%9F%B0%20%EC%B2%B8%20%EC%85%80%EB%A0%89%EC%85%98%20%EC%BA%90%EC%8A%A4%ED%81%AC%205124",
+    "productName": "라프로익 25년 2017 앨런 첸 셀렉션 캐스크 5124",
+    "checkedAt": "2026-12-03T00:55:56.525Z",
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
@@ -556,6 +598,13 @@
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2025%EB%85%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%20%EC%8A%A4%ED%8A%B8%EB%A0%9D%EC%8A%A4%202011",
     "productName": "라프로익 25년 캐스크 스트렝스 2011",
     "checkedAt": "2026-11-10T05:44:35.461Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-25-cask-strength-2012": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2025%EB%85%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%20%EC%8A%A4%ED%8A%B8%EB%A0%9D%EC%8A%A4%202012%2046.7%25",
+    "productName": "라프로익 25년 캐스크 스트렝스 2012 46.7%",
+    "checkedAt": "2026-12-03T00:55:32.021Z",
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
@@ -650,6 +699,20 @@
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
+  "laphroaig-27-1980-sherry": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2027%EB%85%84%201980%20%EC%98%AC%EB%A1%9C%EB%A1%9C%EC%86%8C%20%EC%85%B0%EB%A6%AC%202007",
+    "productName": "라프로익 27년 1980 올로로소 셰리 2007",
+    "checkedAt": "2026-12-03T00:55:40.340Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-27-1981-sherry": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%201981%2027%EB%85%84%20%EC%98%AC%EB%A1%9C%EB%A1%9C%EC%86%8C%20%EC%85%B0%EB%A6%AC%20%EC%BA%90%EC%8A%A4%ED%81%AC%20700ml",
+    "productName": "라프로익 1981 27년 올로로소 셰리 캐스크 700ml",
+    "checkedAt": "2026-12-03T00:58:22.274Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-27-2017": {
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2027%EB%85%84%202017%20%EB%A6%B4%EB%A6%AC%EC%A6%88",
     "productName": "라프로익 27년 2017 릴리즈",
@@ -713,6 +776,13 @@
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
+  "laphroaig-31-1974-sherry": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2031%EB%85%84%201974%20%EC%85%B0%EB%A6%AC%20%EC%BA%90%EC%8A%A4%ED%81%AC%202005",
+    "productName": "라프로익 31년 1974 셰리 캐스크 2005",
+    "checkedAt": "2026-12-03T00:55:35.243Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-32-2015": {
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2032%EB%85%84%202015%20200%EC%A3%BC%EB%85%84%20%ED%95%9C%EC%A0%95%ED%8C%90",
     "productName": "라프로익 32년 2015 200주년 한정판",
@@ -724,6 +794,13 @@
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2032%EB%85%84%202015%20%EB%AF%B8%EA%B5%AD%EC%9A%A9%2046.7%25%20750ml",
     "productName": "라프로익 32년 2015 미국용 46.7% 750ml",
     "checkedAt": "2026-11-11T06:32:50.889Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-40-1960-vintage-reserve": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%2040%EB%85%84%201960%20%EB%B9%88%ED%8B%B0%EC%A7%80%20%EB%A6%AC%EC%A0%80%EB%B8%8C%202001",
+    "productName": "라프로익 40년 1960 빈티지 리저브 2001",
+    "checkedAt": "2026-12-03T00:55:39.866Z",
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
@@ -759,6 +836,13 @@
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%EB%B8%8C%EB%A1%9C%EB%94%94%EC%96%B4%20%EB%B0%B0%EC%B9%98%20002",
     "productName": "라프로익 브로디어 배치 002",
     "checkedAt": "2026-11-11T15:04:02.041Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-cadenhead-2015-10-original": {
+    "url": "https://dailyshot.co/m/search/result?q=%EC%BA%90%EB%93%A0%ED%97%A4%EB%93%9C%20%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202015%2010%EB%85%84%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98",
+    "productName": "캐든헤드 라프로익 2015 10년 오리지널 컬렉션",
+    "checkedAt": "2026-12-03T00:58:48.300Z",
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
@@ -895,6 +979,41 @@
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
+  "laphroaig-capsule-40-2025": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%EC%BA%A1%EC%8A%90%2040%EB%85%84%202025%201.5L",
+    "productName": "라프로익 캡슐 40년 2025 1.5L",
+    "checkedAt": "2026-12-03T00:58:23.063Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-dt-octave-2011-13-5642819": {
+    "url": "https://dailyshot.co/m/item/30379?item=638668&seller=15845",
+    "productName": "던컨 테일러 옥타브 라프로익 2011 13년",
+    "checkedAt": "2026-12-03T00:58:27.429Z",
+    "scope": "exact-product",
+    "note": "13년·54.4%·700ml 판매가입니다. 다른 연수나 도수가 명시된 판매처는 집계에서 제외합니다."
+  },
+  "laphroaig-dt-octave-2011-14-5642769": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%8D%98%EC%BB%A8%20%ED%85%8C%EC%9D%BC%EB%9F%AC%20%EC%98%A5%ED%83%80%EB%B8%8C%20%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202011%2014%EB%85%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%205642769",
+    "productName": "던컨 테일러 옥타브 라프로익 2011 14년 캐스크 5642769",
+    "checkedAt": "2026-12-03T00:58:29.274Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-dt-octave-2011-14-korea": {
+    "url": "https://dailyshot.co/m/item/31974?item=619716&seller=15894",
+    "productName": "던컨 테일러 옥타브 2011 라프로익 14년 올로로쏘 옥타브 캐스크 피니시",
+    "checkedAt": "2026-12-03T00:58:28.720Z",
+    "scope": "exact-product",
+    "note": "14년·53.9%·700ml 판매가입니다. 다른 연수나 도수가 명시된 판매처는 집계에서 제외합니다."
+  },
+  "laphroaig-dt-single-cask-2011-12-56409": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%8D%98%EC%BB%A8%20%ED%85%8C%EC%9D%BC%EB%9F%AC%20%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202011%2012%EB%85%84%20%EC%8B%B1%EA%B8%80%20%EC%BA%90%EC%8A%A4%ED%81%AC%2056409",
+    "productName": "던컨 테일러 라프로익 2011 12년 싱글 캐스크 56409",
+    "checkedAt": "2026-12-03T00:58:29.357Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-elements-l1-0": {
     "url": "https://dailyshot.co/m/item/23377",
     "productName": "라프로익 엘리먼츠 L1.0",
@@ -934,6 +1053,13 @@
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%ED%94%84%EB%A0%8C%EB%93%9C%EC%8B%AD%20%EC%BA%90%EC%8A%A4%ED%81%AC%20%232%2018%EB%85%84",
     "productName": "라프로익 프렌드십 캐스크 #2 18년",
     "checkedAt": "2026-11-11T06:26:53.346Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-friendship-cask-3": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%ED%94%84%EB%A0%8C%EB%93%9C%EC%8B%AD%20%EC%BA%90%EC%8A%A4%ED%81%AC%20%233%2012%EB%85%84",
+    "productName": "라프로익 프렌드십 캐스크 #3 12년",
+    "checkedAt": "2026-12-03T00:55:17.000Z",
     "scope": "search",
     "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
@@ -1070,6 +1196,27 @@
     "scope": "exact-product",
     "note": "동일 제품·도수·용량을 확인한 데일리샷 상품입니다."
   },
+  "laphroaig-signatory-1998-16-700389": {
+    "url": "https://dailyshot.co/m/search/result?q=%EC%8B%9C%EA%B7%B8%EB%82%98%ED%86%A0%EB%A6%AC%20%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%201998%2016%EB%85%84%20%EC%BA%90%EC%8A%A4%ED%81%AC%20700389",
+    "productName": "시그나토리 라프로익 1998 16년 캐스크 700389",
+    "checkedAt": "2026-12-03T00:58:36.404Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-signatory-2000-25-4078": {
+    "url": "https://dailyshot.co/m/search/result?q=%EC%8B%9C%EA%B7%B8%EB%82%98%ED%86%A0%EB%A6%AC%20%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202000%2025%EB%85%84%20%EC%8B%9C%EB%B0%8D%ED%84%B4%EC%8A%A4%20%EC%B4%88%EC%9D%B4%EC%8A%A4%20%EC%BA%90%EC%8A%A4%ED%81%AC%204078",
+    "productName": "시그나토리 라프로익 2000 25년 시밍턴스 초이스 캐스크 4078",
+    "checkedAt": "2026-12-03T00:58:36.427Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-signatory-2016-10-ucf": {
+    "url": "https://dailyshot.co/m/search/result?q=%EC%8B%9C%EA%B7%B8%EB%82%98%ED%86%A0%EB%A6%AC%20%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%202016%2010%EB%85%84%20%EC%96%B8%EC%B9%A0%ED%95%84%ED%84%B0%EB%93%9C%20%EC%BB%AC%EB%A0%89%EC%85%98",
+    "productName": "시그나토리 라프로익 2016 10년 언칠필터드 컬렉션",
+    "checkedAt": "2026-12-03T00:58:46.939Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
   "laphroaig-strong-characters-1": {
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%EC%8A%A4%ED%8A%B8%EB%A1%B1%20%EC%BA%90%EB%A6%AD%ED%84%B0%EC%8A%A4%20%EC%B1%95%ED%84%B0%201%2033%EB%85%84",
     "productName": "라프로익 스트롱 캐릭터스 챕터 1 33년",
@@ -1090,6 +1237,20 @@
     "checkedAt": "2026-10-28T04:08:23.684Z",
     "scope": "exact-product",
     "note": "동일 제품·도수·용량을 확인한 데일리샷 상품입니다. 조회 시 구매 가능한 국내 스토어 판매가가 없어 금액을 표시하지 않습니다."
+  },
+  "laphroaig-vintage-1976-750": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%EB%B9%88%ED%8B%B0%EC%A7%80%201976%20750ml",
+    "productName": "라프로익 빈티지 1976 750ml",
+    "checkedAt": "2026-12-03T00:58:18.655Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
+  },
+  "laphroaig-vintage-1977-750": {
+    "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%EB%B9%88%ED%8B%B0%EC%A7%80%201977%20750ml",
+    "productName": "라프로익 빈티지 1977 750ml",
+    "checkedAt": "2026-12-03T00:58:18.657Z",
+    "scope": "search",
+    "note": "동일 제품·배치의 판매 정보를 확인하지 못했습니다. 데일리샷 검색 결과에서 현재 입고 여부를 확인하세요."
   },
   "laphroaig-wall-36-peat": {
     "url": "https://dailyshot.co/m/search/result?q=%EB%9D%BC%ED%94%84%EB%A1%9C%EC%9D%B5%20%EC%9B%94%20%EC%BB%AC%EB%A0%89%EC%85%98%2036%EB%85%84%20%ED%94%BC%ED%8A%B8%20%EC%97%90%EB%94%94%EC%85%98",

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T02:56:16.809Z",
-  "catalogCount": 575,
-  "processedCount": 575,
-  "matchedCount": 341,
-  "pricedCount": 323,
+  "generatedAt": "2026-12-03T00:58:52.675Z",
+  "catalogCount": 598,
+  "processedCount": 598,
+  "matchedCount": 343,
+  "pricedCount": 325,
   "scope": "Dailyshot in-stock domestic store listings (service_type=1), before coupons, same product and volume",
   "entries": {
     "aberlour-12": {
@@ -7839,6 +7839,102 @@
         }
       ]
     },
+    "laphroaig-10-cask-strength-green-stripe": {
+      "status": "no-exact-match",
+      "name": "라프로익 10년 캐스크 스트렝스 그린 스트라이프 57.3%",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 5395,
+          "name": "발렌타인 17년 700ml",
+          "englishName": "Ballantine's 17yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
+    "laphroaig-10-cask-strength-red-stripe": {
+      "status": "no-exact-match",
+      "name": "라프로익 10년 캐스크 스트렝스 레드 스트라이프 55.7%",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 5395,
+          "name": "발렌타인 17년 700ml",
+          "englishName": "Ballantine's 17yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3180,
+          "name": "메이커스 마크 700ml",
+          "englishName": "Maker's Mark 700ml",
+          "volume": "700ml",
+          "abv": "45%"
+        }
+      ]
+    },
     "laphroaig-10-sherry": {
       "status": "priced",
       "name": "라프로익 10년 셰리 오크",
@@ -8096,6 +8192,54 @@
         }
       ]
     },
+    "laphroaig-17-feis-ile-2004-4299": {
+      "status": "no-exact-match",
+      "name": "라프로익 17년 1987 페스 일레 2004 캐스크 4299",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 1679,
+          "name": "라가불린 16년",
+          "englishName": "Lagavulin 16yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
     "laphroaig-18-2024-relaunch": {
       "status": "no-exact-match",
       "name": "라프로익 18년 2024 리런치",
@@ -8207,6 +8351,102 @@
         }
       ]
     },
+    "laphroaig-2011-team-2026-5943": {
+      "status": "no-exact-match",
+      "name": "라프로익 2011 팀 릴리즈 2/2026 아몬티야도 캐스크 5943",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
+    "laphroaig-2012-feis-ile-2026-802": {
+      "status": "no-exact-match",
+      "name": "라프로익 2012 페스 일레 2026 싱글 캐스크 802",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
     "laphroaig-21-fol-2015": {
       "status": "no-exact-match",
       "name": "라프로익 21년 FoL 21주년 2015 350ml",
@@ -8252,6 +8492,54 @@
           "englishName": "Wild Turkey 101 750ml",
           "volume": "750ml",
           "abv": "50.5%"
+        }
+      ]
+    },
+    "laphroaig-25-allen-chen-5124": {
+      "status": "no-exact-match",
+      "name": "라프로익 25년 2017 앨런 첸 셀렉션 캐스크 5124",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
         }
       ]
     },
@@ -8411,6 +8699,54 @@
           "englishName": "Laphroaig 15yo 46%",
           "volume": "700ml",
           "abv": "46%"
+        }
+      ]
+    },
+    "laphroaig-25-cask-strength-2012": {
+      "status": "no-exact-match",
+      "name": "라프로익 25년 캐스크 스트렝스 2012 46.7%",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
         }
       ]
     },
@@ -8972,6 +9308,102 @@
         }
       ]
     },
+    "laphroaig-27-1980-sherry": {
+      "status": "no-exact-match",
+      "name": "라프로익 27년 1980 올로로소 셰리 2007",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 37532,
+          "name": "라프로익 15년 46%",
+          "englishName": "Laphroaig 15yo 46%",
+          "volume": "700ml",
+          "abv": "46%"
+        }
+      ]
+    },
+    "laphroaig-27-1981-sherry": {
+      "status": "no-exact-match",
+      "name": "라프로익 1981 27년 올로로소 셰리 캐스크 700ml",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3208,
+          "name": "로얄살루트 21년 700ml",
+          "englishName": "Royal Salute 21yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        }
+      ]
+    },
     "laphroaig-27-2017": {
       "status": "no-exact-match",
       "name": "라프로익 27년 2017 릴리즈",
@@ -9404,6 +9836,54 @@
         }
       ]
     },
+    "laphroaig-31-1974-sherry": {
+      "status": "no-exact-match",
+      "name": "라프로익 31년 1974 셰리 캐스크 2005",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
     "laphroaig-32-2015": {
       "status": "no-exact-match",
       "name": "라프로익 32년 2015 200주년 한정판",
@@ -9495,6 +9975,54 @@
           "topProductId": 2329,
           "name": "글렌피딕 12년 700ml",
           "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
+    "laphroaig-40-1960-vintage-reserve": {
+      "status": "no-exact-match",
+      "name": "라프로익 40년 1960 빈티지 리저브 2001",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
           "volume": "700ml",
           "abv": "40%"
         }
@@ -9737,6 +10265,54 @@
           "englishName": "Laphroaig Quarter Cask",
           "volume": "700ml",
           "abv": "48%"
+        }
+      ]
+    },
+    "laphroaig-cadenhead-2015-10-original": {
+      "status": "no-exact-match",
+      "name": "캐든헤드 라프로익 2015 10년 오리지널 컬렉션",
+      "inspected": [
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 5395,
+          "name": "발렌타인 17년 700ml",
+          "englishName": "Ballantine's 17yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 3695,
+          "name": "듀어스 12년 700ml",
+          "englishName": "Dewar's 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
         }
       ]
     },
@@ -10553,6 +11129,180 @@
         }
       ]
     },
+    "laphroaig-capsule-40-2025": {
+      "status": "no-exact-match",
+      "name": "라프로익 캡슐 40년 2025 1.5L",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 24591,
+          "name": "라프로익 10년 CS 배치 17",
+          "englishName": "Laphroaig 10yo CS Batch 17",
+          "volume": "700ml",
+          "abv": "58.3%"
+        },
+        {
+          "topProductId": 24444,
+          "name": "라프로익 PX 캐스크 1L",
+          "englishName": "Laphroaig PX Cask 1L",
+          "volume": "1000ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 38577,
+          "name": "잭 다니엘스 맥라렌 에디션 2026",
+          "englishName": "Jack Daniel's McLAREN Edition 2026",
+          "volume": "700ml",
+          "abv": "43%"
+        }
+      ]
+    },
+    "laphroaig-dt-octave-2011-13-5642819": {
+      "status": "priced",
+      "name": "던컨 테일러 옥타브 라프로익 2011 13년 캐스크 5642819",
+      "topProductId": 30379,
+      "volumeMl": 700,
+      "rawOfferCount": 8,
+      "acceptedOfferCount": 7,
+      "pages": [
+        {
+          "url": "https://api.dailyshot.co/item-sellers/?item_id=619116&page=1&page_size=100&service_type=1&ordering=price&include_sold_out=0&group_same_price=0",
+          "checkedAt": "2026-12-03T00:58:29.106Z",
+          "count": 8
+        }
+      ]
+    },
+    "laphroaig-dt-octave-2011-14-5642769": {
+      "status": "no-exact-match",
+      "name": "던컨 테일러 옥타브 라프로익 2011 14년 캐스크 5642769",
+      "inspected": [
+        {
+          "topProductId": 31974,
+          "name": "던컨 테일러 옥타브 2011 라프로익 14년 올로로쏘 옥타브 캐스크 피니시",
+          "englishName": "Duncan Taylor Octave 2011 Laphroaig 14yo Oloroso Octave Cask Finish",
+          "volume": "700ml",
+          "abv": "53.9%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 5395,
+          "name": "발렌타인 17년 700ml",
+          "englishName": "Ballantine's 17yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 3695,
+          "name": "듀어스 12년 700ml",
+          "englishName": "Dewar's 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
+    "laphroaig-dt-octave-2011-14-korea": {
+      "status": "priced",
+      "name": "던컨 테일러 옥타브 2011 라프로익 14년 올로로쏘 옥타브 캐스크 피니시",
+      "topProductId": 31974,
+      "volumeMl": 700,
+      "rawOfferCount": 14,
+      "acceptedOfferCount": 14,
+      "pages": [
+        {
+          "url": "https://api.dailyshot.co/item-sellers/?item_id=421096&page=1&page_size=100&service_type=1&ordering=price&include_sold_out=0&group_same_price=0",
+          "checkedAt": "2026-12-03T00:58:29.192Z",
+          "count": 14
+        }
+      ]
+    },
+    "laphroaig-dt-single-cask-2011-12-56409": {
+      "status": "no-exact-match",
+      "name": "던컨 테일러 라프로익 2011 12년 싱글 캐스크 56409",
+      "inspected": [
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 3695,
+          "name": "듀어스 12년 700ml",
+          "englishName": "Dewar's 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 5395,
+          "name": "발렌타인 17년 700ml",
+          "englishName": "Ballantine's 17yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3180,
+          "name": "메이커스 마크 700ml",
+          "englishName": "Maker's Mark 700ml",
+          "volume": "700ml",
+          "abv": "45%"
+        }
+      ]
+    },
     "laphroaig-elements-l1-0": {
       "status": "priced",
       "name": "라프로익 엘리먼츠 L1.0",
@@ -10778,6 +11528,54 @@
           "topProductId": 2329,
           "name": "글렌피딕 12년 700ml",
           "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        }
+      ]
+    },
+    "laphroaig-friendship-cask-3": {
+      "status": "no-exact-match",
+      "name": "라프로익 프렌드십 캐스크 #3 12년",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 1679,
+          "name": "라가불린 16년",
+          "englishName": "Lagavulin 16yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 3208,
+          "name": "로얄살루트 21년 700ml",
+          "englishName": "Royal Salute 21yo",
           "volume": "700ml",
           "abv": "40%"
         },
@@ -11417,6 +12215,150 @@
         }
       ]
     },
+    "laphroaig-signatory-1998-16-700389": {
+      "status": "no-exact-match",
+      "name": "시그나토리 라프로익 1998 16년 캐스크 700389",
+      "inspected": [
+        {
+          "topProductId": 41892,
+          "name": "시그나토리 스페이사이드(M) 2008 18년 100 프루프 익셉셔널 #17",
+          "englishName": "Signatory Speyside(M) 2008 18yo 100 Proof Exceptional #17",
+          "volume": "700ml",
+          "abv": "57.1%"
+        },
+        {
+          "topProductId": 41705,
+          "name": "시그나토리 2014 달모어 12년 코리아 익스클루시브",
+          "englishName": "Signatory 2014 Dalmore 12yo Korea Exclusive",
+          "volume": "700ml",
+          "abv": "54.2%"
+        },
+        {
+          "topProductId": 6005,
+          "name": "시바스 리갈 15년",
+          "englishName": "Chivas Regal 15yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 8088,
+          "name": "시바스 리갈 18년",
+          "englishName": "Chivas Regal 18yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
+    "laphroaig-signatory-2000-25-4078": {
+      "status": "no-exact-match",
+      "name": "시그나토리 라프로익 2000 25년 시밍턴스 초이스 캐스크 4078",
+      "inspected": [
+        {
+          "topProductId": 41892,
+          "name": "시그나토리 스페이사이드(M) 2008 18년 100 프루프 익셉셔널 #17",
+          "englishName": "Signatory Speyside(M) 2008 18yo 100 Proof Exceptional #17",
+          "volume": "700ml",
+          "abv": "57.1%"
+        },
+        {
+          "topProductId": 41705,
+          "name": "시그나토리 2014 달모어 12년 코리아 익스클루시브",
+          "englishName": "Signatory 2014 Dalmore 12yo Korea Exclusive",
+          "volume": "700ml",
+          "abv": "54.2%"
+        },
+        {
+          "topProductId": 6005,
+          "name": "시바스 리갈 15년",
+          "englishName": "Chivas Regal 15yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3208,
+          "name": "로얄살루트 21년 700ml",
+          "englishName": "Royal Salute 21yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        }
+      ]
+    },
+    "laphroaig-signatory-2016-10-ucf": {
+      "status": "no-exact-match",
+      "name": "시그나토리 라프로익 2016 10년 언칠필터드 컬렉션",
+      "inspected": [
+        {
+          "topProductId": 41892,
+          "name": "시그나토리 스페이사이드(M) 2008 18년 100 프루프 익셉셔널 #17",
+          "englishName": "Signatory Speyside(M) 2008 18yo 100 Proof Exceptional #17",
+          "volume": "700ml",
+          "abv": "57.1%"
+        },
+        {
+          "topProductId": 41705,
+          "name": "시그나토리 2014 달모어 12년 코리아 익스클루시브",
+          "englishName": "Signatory 2014 Dalmore 12yo Korea Exclusive",
+          "volume": "700ml",
+          "abv": "54.2%"
+        },
+        {
+          "topProductId": 6005,
+          "name": "시바스 리갈 15년",
+          "englishName": "Chivas Regal 15yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 8088,
+          "name": "시바스 리갈 18년",
+          "englishName": "Chivas Regal 18yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 4888,
+          "name": "조니워커 그린 15년 700ml",
+          "englishName": "Johnnie Walker Green 15yo",
+          "volume": "700ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 2329,
+          "name": "글렌피딕 12년 700ml",
+          "englishName": "Glenfiddich 12yo 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
     "laphroaig-strong-characters-1": {
       "status": "no-exact-match",
       "name": "라프로익 스트롱 캐릭터스 챕터 1 33년",
@@ -11525,6 +12467,102 @@
           "url": "https://api.dailyshot.co/item-sellers/?item_id=385345&page=1&page_size=100&service_type=1&ordering=price&include_sold_out=0&group_same_price=0",
           "checkedAt": "2026-10-28T04:08:24.277Z",
           "count": 0
+        }
+      ]
+    },
+    "laphroaig-vintage-1976-750": {
+      "status": "no-exact-match",
+      "name": "라프로익 빈티지 1976 750ml",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3208,
+          "name": "로얄살루트 21년 700ml",
+          "englishName": "Royal Salute 21yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        }
+      ]
+    },
+    "laphroaig-vintage-1977-750": {
+      "status": "no-exact-match",
+      "name": "라프로익 빈티지 1977 750ml",
+      "inspected": [
+        {
+          "topProductId": 23979,
+          "name": "라프로익 10년 셰리 오크 피니시 700ml",
+          "englishName": "Laphroaig 10yo Sherry Oak Finish 700ml",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 17652,
+          "name": "라프로익 10년 43% 750ml",
+          "englishName": "Laphroaig 10yo 43% 750ml",
+          "volume": "750ml",
+          "abv": "43%"
+        },
+        {
+          "topProductId": 23144,
+          "name": "라프로익 쿼터 캐스크",
+          "englishName": "Laphroaig Quarter Cask",
+          "volume": "700ml",
+          "abv": "48%"
+        },
+        {
+          "topProductId": 6429,
+          "name": "라벨 5 700ml",
+          "englishName": "Label 5 700ml",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3208,
+          "name": "로얄살루트 21년 700ml",
+          "englishName": "Royal Salute 21yo",
+          "volume": "700ml",
+          "abv": "40%"
+        },
+        {
+          "topProductId": 3249,
+          "name": "조니워커 더블 블랙 700ml",
+          "englishName": "Johnnie Walker Double Black 700ml",
+          "volume": "700ml",
+          "abv": "40%"
         }
       ]
     },

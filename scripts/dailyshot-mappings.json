@@ -1372,6 +1372,44 @@
     "verifiedAt": "2026-11-12",
     "note": "Exact10year,SherryOakFinish,48%,750ml matched to actual bottle/tube and Dailyshot Information.700ml excluded."
   },
+  "laphroaig-dt-octave-2011-13-5642819": {
+    "topProductId": 30379,
+    "volumeMl": 700,
+    "productName": "던컨 테일러 옥타브 라프로익 2011 13년",
+    "englishName": "Duncan Taylor Octave Laphroaig 2011 13yo",
+    "abv": 54.4,
+    "method": "manual-verified-expression",
+    "sourceUrl": "https://dailyshot.co/m/item/30379",
+    "verifiedAt": "2026-12-03",
+    "checkSellerAgeAndAbv": true,
+    "note": "Exact 13 years, 2011, 54.4%, 700ml and label match. Seller item 619116 explicitly stocks 14 years.",
+    "priceNote": "13년·54.4%·700ml 판매가입니다. 다른 연수나 도수가 명시된 판매처는 집계에서 제외합니다."
+  },
+  "laphroaig-dt-octave-2011-14-korea": {
+    "topProductId": 31974,
+    "volumeMl": 700,
+    "productName": "던컨 테일러 옥타브 2011 라프로익 14년 올로로쏘 옥타브 캐스크 피니시",
+    "englishName": "Duncan Taylor Octave 2011 Laphroaig 14yo Oloroso Octave Cask Finish",
+    "abv": 53.9,
+    "method": "manual-verified-expression",
+    "sourceUrl": "https://dailyshot.co/m/item/31974",
+    "verifiedAt": "2026-12-03",
+    "checkSellerAgeAndAbv": true,
+    "note": "Exact 14 years, 2011, Oloroso octave, 53.9%, 700ml and Korean retailer bottle photo.",
+    "priceNote": "14년·53.9%·700ml 판매가입니다. 다른 연수나 도수가 명시된 판매처는 집계에서 제외합니다."
+  },
+  "laphroaig-samaroli-1997-magnifico-3324-daldal": {
+    "topProductId": 10369,
+    "volumeMl": 700,
+    "productName": "사마롤리 1997 라프로익 25년 마그니피코",
+    "englishName": "Samaroli 1997 Laphroaig 25yo Magnifico",
+    "abv": 45,
+    "method": "manual-verified-expression",
+    "sourceUrl": "https://dailyshot.co/m/item/10369",
+    "verifiedAt": "2026-12-03",
+    "checkSellerAgeAndAbv": true,
+    "note": "Dailyshot imagery and description identify the DalDal Private Edition from cask 3324, 45%, 700ml."
+  },
   "laphroaig-select-750": {
     "topProductId": 11421,
     "volumeMl": 750,

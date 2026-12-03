@@ -78720,6 +78720,137 @@
       }
     ]
   },
+  "laphroaig-dt-octave-2011-13-5642819": {
+    "average": 440714,
+    "currency": "KRW",
+    "volumeMl": 700,
+    "sampleCount": 7,
+    "min": 413500,
+    "max": 489000,
+    "checkedAt": "2026-12-03T00:58:29.106Z",
+    "sourceUrl": "https://dailyshot.co/m/items/619116/sellers",
+    "offers": [
+      {
+        "price": 413500,
+        "url": "https://dailyshot.co/m/item/30379?item=638668&seller=15845",
+        "seller": "백룸"
+      },
+      {
+        "price": 428000,
+        "url": "https://dailyshot.co/m/item/30379?item=481618&seller=51014",
+        "seller": "AS(알코올수지)"
+      },
+      {
+        "price": 437500,
+        "url": "https://dailyshot.co/m/item/30379?item=509762&seller=23",
+        "seller": "위스키파크 성남 본점"
+      },
+      {
+        "price": 439000,
+        "url": "https://dailyshot.co/m/item/30379?item=462745&seller=4186",
+        "seller": "위스키파크 목동점"
+      },
+      {
+        "price": 439000,
+        "url": "https://dailyshot.co/m/item/30379?item=402039&seller=3076",
+        "seller": "위스키파크 구리갈매점"
+      },
+      {
+        "price": 439000,
+        "url": "https://dailyshot.co/m/item/30379?item=409251&seller=4597",
+        "seller": "위스키파크 수원점"
+      },
+      {
+        "price": 489000,
+        "url": "https://dailyshot.co/m/item/30379?item=382105&seller=16338",
+        "seller": "로랜드 주류상회"
+      }
+    ],
+    "note": "13년·54.4%·700ml 판매가입니다. 다른 연수나 도수가 명시된 판매처는 집계에서 제외합니다."
+  },
+  "laphroaig-dt-octave-2011-14-korea": {
+    "average": 381000,
+    "currency": "KRW",
+    "volumeMl": 700,
+    "sampleCount": 14,
+    "min": 348000,
+    "max": 429000,
+    "checkedAt": "2026-12-03T00:58:29.192Z",
+    "sourceUrl": "https://dailyshot.co/m/items/421096/sellers",
+    "offers": [
+      {
+        "price": 348000,
+        "url": "https://dailyshot.co/m/item/31974?item=619716&seller=15894",
+        "seller": "AB(알코올부천)"
+      },
+      {
+        "price": 348000,
+        "url": "https://dailyshot.co/m/item/31974?item=619970&seller=55829",
+        "seller": "AB(알코올파주)"
+      },
+      {
+        "price": 359000,
+        "url": "https://dailyshot.co/m/item/31974?item=621264&seller=2851",
+        "seller": "씨에스 보틀샵"
+      },
+      {
+        "price": 359000,
+        "url": "https://dailyshot.co/m/item/31974?item=569638&seller=51014",
+        "seller": "AS(알코올수지)"
+      },
+      {
+        "price": 369000,
+        "url": "https://dailyshot.co/m/item/31974?item=418491&seller=149",
+        "seller": "고래맥주창고 방이점"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=421096&seller=38896",
+        "seller": "링크"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=560294&seller=55828",
+        "seller": "베르"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=421083&seller=41476",
+        "seller": "더 글렌"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=421337&seller=3316",
+        "seller": "더오크"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=508275&seller=15829",
+        "seller": "더 위스키 (The Whisky)"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=508336&seller=36405",
+        "seller": "아이위스키"
+      },
+      {
+        "price": 389000,
+        "url": "https://dailyshot.co/m/item/31974?item=509391&seller=44619",
+        "seller": "위스키 하우스"
+      },
+      {
+        "price": 399000,
+        "url": "https://dailyshot.co/m/item/31974?item=507777&seller=18160",
+        "seller": "안산마트"
+      },
+      {
+        "price": 429000,
+        "url": "https://dailyshot.co/m/item/31974?item=461964&seller=208",
+        "seller": "베스트마트"
+      }
+    ],
+    "note": "14년·53.9%·700ml 판매가입니다. 다른 연수나 도수가 명시된 판매처는 집계에서 제외합니다."
+  },
   "laphroaig-elements-l1-0": {
     "average": 495105,
     "currency": "KRW",

@@ -8,6 +8,7 @@ import {
   approvedReleaseMatches,
   declaredReleaseYears,
   offerBatchMatches,
+  sellerAgeAndAbvMatch,
   sellerReleaseMatches,
 } from "./dailyshot-matching.mjs";
 
@@ -397,8 +398,9 @@ async function getOffers(catalogItem, mapping, detail) {
         !seller.is_active ||
         !(item.price > 0) ||
         isBundle(offerLabel) ||
-        !offerBatchMatches(catalogItem, item)
-        || !sellerReleaseMatches(catalogItem, mapping, item)
+        !offerBatchMatches(catalogItem, item) ||
+        !sellerReleaseMatches(catalogItem, mapping, item) ||
+        (mapping.checkSellerAgeAndAbv && !sellerAgeAndAbvMatch(catalogItem, item))
       )
         continue;
       const namedVolumes = [
@@ -581,7 +583,11 @@ async function worker() {
             match.mapping,
             match.detail.data,
           );
-          if (result.price) prices[item.id] = result.price;
+          if (result.price) {
+            prices[item.id] = result.price;
+            if (match.mapping.checkSellerAgeAndAbv && products[item.id])
+              products[item.id].url = result.price.offers[0].url;
+          }
           coverage[item.id] = {
             status: result.price ? "priced" : "no-available-store-offers",
             name: item.name,
