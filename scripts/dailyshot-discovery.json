@@ -2216,6 +2216,18 @@
     "abv": 48,
     "method": "exact-name-and-abv"
   },
+  "laphroaig-samaroli-1997-magnifico-3324-daldal": {
+    "topProductId": 10369,
+    "volumeMl": 700,
+    "productName": "사마롤리 1997 라프로익 25년 마그니피코",
+    "englishName": "Samaroli 1997 Laphroaig 25yo Magnifico",
+    "abv": 45,
+    "method": "manual-verified-expression",
+    "sourceUrl": "https://dailyshot.co/m/item/10369",
+    "verifiedAt": "2026-12-03",
+    "checkSellerAgeAndAbv": true,
+    "note": "Dailyshot imagery and description identify the DalDal Private Edition from cask 3324, 45%, 700ml."
+  },
   "laphroaig-select-750": {
     "topProductId": 11421,
     "volumeMl": 750,

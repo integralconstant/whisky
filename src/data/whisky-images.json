@@ -3797,6 +3797,15 @@
     "downloadedUrl": "https://www.oaksliquors.com/product_images/img_48_1_a1.jpg",
     "checkedAt": "2026-11-12T01:00:00.252Z"
   },
+  "laphroaig-samaroli-1997-magnifico-3324-daldal": {
+    "path": "/images/whisky-laphroaig-samaroli-1997-magnifico-3324-daldal.webp",
+    "imageUrl": "https://d1e2y5wc27crnp.cloudfront.net/media/core/product/thumbnail/9a972414-a85e-48e0-b3c6-8a6fcf3b9303.webp",
+    "sourceUrl": "https://dailyshot.co/m/item/10369",
+    "productName": "Samaroli 1997 Laphroaig 25 Year Old Magnifico DalDal Private Edition Cask 3324 700ml",
+    "note": "Reviewed the Korean seller's actual product photo with the black case, gold capsule and saxophone artwork. Dailyshot and DalDal describe cask 3324 and identify the 45% 700ml private edition.",
+    "downloadedUrl": "https://d1e2y5wc27crnp.cloudfront.net/media/core/product/thumbnail/9a972414-a85e-48e0-b3c6-8a6fcf3b9303.webp",
+    "checkedAt": "2026-12-03T12:28:46.051Z"
+  },
   "laphroaig-select-750": {
     "path": "/images/whisky-laphroaig-select-750.webp",
     "imageUrl": "https://d1e2y5wc27crnp.cloudfront.net/media/core/product/thumbnail/1e53b0d6-e43e-4bff-b92b-999312d3d7b8.webp",
@@ -3859,6 +3868,24 @@
     "note": "생산자의 병·튜브 및 뒷면 사진에서 Triple Wood·48%·70cl을 직접 확인했습니다.",
     "downloadedUrl": "https://www.laphroaig.com/sites/default/files/styles/original/public/2023-12/Laphroaig-triple-wood-bottle-and-tube.jpg.webp?itok=h1rUY8Xf",
     "checkedAt": "2026-10-28T04:08:11.360Z"
+  },
+  "laphroaig-tws-2013-12-madeira-1328": {
+    "path": "/images/whisky-laphroaig-tws-2013-12-madeira-1328.avif",
+    "imageUrl": "https://www.theraremalt.com/cdn/shop/files/IMG_8465.jpg?v=1774270011&width=1100",
+    "sourceUrl": "https://www.theraremalt.com/products/laphroaig-12-year-old-2013-tws-exclusive-madeira-single-cask-1328",
+    "productName": "Laphroaig 2013 12 Year Old The Whisky Shop Madeira Single Cask 1328 700ml",
+    "note": "Actual label shows Madeira hogshead 1328, 2013/2025, 318 bottles, 700ml and 51.6%. The exclusive retailer confirms 12 years.",
+    "downloadedUrl": "https://www.theraremalt.com/cdn/shop/files/IMG_8465.jpg?v=1774270011&width=600",
+    "checkedAt": "2026-12-03T12:32:06.262Z"
+  },
+  "laphroaig-tws-2013-13-sherry-803976": {
+    "path": "/images/whisky-laphroaig-tws-2013-13-sherry-803976.webp",
+    "imageUrl": "https://www.theraremalt.com/cdn/shop/files/DSC_0092_a87322d5-c008-4e7a-a10b-943211cf642d.jpg?v=1794568356&width=1100",
+    "sourceUrl": "https://www.theraremalt.com/products/laphroaig-13-year-old-2013-tws-exclusive-sherry-single-cask",
+    "productName": "Laphroaig 2013 13 Year Old The Whisky Shop Sherry Single Cask 803976 700ml",
+    "note": "Actual label and exclusive retailer agree on cask 803976, first-fill sherry hogshead, 2013/2026, 300 bottles, 700ml and 58.6%. The retailer confirms 13 years.",
+    "downloadedUrl": "https://www.theraremalt.com/cdn/shop/files/DSC_0092_a87322d5-c008-4e7a-a10b-943211cf642d.jpg?v=1794568356&width=600",
+    "checkedAt": "2026-12-03T12:32:05.703Z"
   },
   "laphroaig-vintage-1976-750": {
     "path": "/images/whisky-laphroaig-vintage-1976-750.webp",

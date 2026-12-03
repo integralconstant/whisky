@@ -7,11 +7,14 @@ const cairdeas30 = "https://whisky.auction/auctions/lot/94973/laphroaig-cairdeas
 const cairdeas15 = "https://www.australianwhiskyauctions.com.au/lot-401185/laphroaig-cairdeas-15-year-old";
 const paris20 = "https://hedonism.co.uk/products/laphroaig-20-year-old-double-cask-paris-duty-free-c-2010";
 const heathrow21 = "https://live.whisky-onlineauctions.com/pages/product-history-page?mproduct=laphroaig-21-year-old-heathrow-t5-opening-2008&mproductId=6920011579556";
+const madeira1328 = "https://www.whiskyshop.com/laphroaig-12yo-madeira-single-cask-tws-exclusive-51-6-70cl";
+const sherry803976 = "https://www.whiskyshop.com/laphroaig-2013-sherry-hogshead-single-cask-tws-exclusive-56-7-70cl";
 
 const verifiedCaskStrength = new Set([
   "laphroaig-kirsch-50th-px-156",
   "laphroaig-kirsch-50th-bourbon-611542",
   "laphroaig-21-heathrow-terminal-5-2008",
+  "laphroaig-tws-2013-12-madeira-1328",
 ]);
 
 export const laphroaigSpecialReleases = createWhiskyGroup(
@@ -113,6 +116,32 @@ export const laphroaigSpecialReleases = createWhiskyGroup(
       "피트와 가죽, 정향과 후추에 소금기, 쌉쌀한 오렌지, 만다린과 망고가 어우러집니다.",
       "풍미가 한층 부드러워지며 은은한 오크와 함께 길게 이어집니다.",
       heathrow21,
+    ],
+    [
+      "laphroaig-tws-2013-12-madeira-1328",
+      "라프로익 2013 12년 마데이라 싱글 캐스크 1328",
+      "Laphroaig 2013 12 Year Old The Whisky Shop Madeira Single Cask 1328 700ml",
+      51.6,
+      12,
+      ["피트", "스모키", "건과일", "베리", "담배", "꿀", "사과", "정향", "계피", "바다·소금"],
+      "더 위스키 숍 한정 싱글 캐스크 셀렉션. 2013년 증류 원액을 마데이라 혹스헤드 1328에서 숙성하고 2025년에 병입했습니다. 실물 라벨에 총 318병이 표시돼 있으며, 향미는 Mark Bostock의 시음을 요약했습니다.",
+      "약품을 연상시키는 피트와 모닥불 연기 뒤로 말린 무화과와 건포도, 졸인 붉은 베리와 담뱃잎 향이 올라옵니다.",
+      "기름진 피트 연기에 꿀과 구운 사과, 무화과가 겹치고 정향·계피의 따뜻함이 더해집니다.",
+      "은은한 피트, 소금기와 오크 풍미가 길게 남습니다.",
+      madeira1328,
+    ],
+    [
+      "laphroaig-tws-2013-13-sherry-803976",
+      "라프로익 2013 13년 셰리 싱글 캐스크 803976",
+      "Laphroaig 2013 13 Year Old The Whisky Shop Sherry Single Cask 803976 700ml",
+      58.6,
+      13,
+      ["피트", "셰리", "건과일", "초콜릿", "핵과일", "가죽", "오크", "스모키"],
+      "더 위스키 숍을 위한 증류소 한정 병입. 2013년 6월부터 퍼스트 필 셰리 혹스헤드 803976에서 숙성해 2026년 7월 300병 병입했습니다. 향미는 해당 제품 판매처의 안내에 따릅니다.",
+      "건포도와 다크 초콜릿, 체리에 피트와 가죽, 파이프 담배를 연상시키는 연기가 섞입니다.",
+      "가벼운 연기로 시작해 짙은 오크와 핵과일, 대추야자가 더해집니다.",
+      "따뜻하고 긴 여운에 부드러운 탄닌과 점차 짙어지는 피트가 느껴집니다.",
+      sherry803976,
     ],
   ],
 ).map((item) => ({

@@ -62,7 +62,10 @@ test("CS searches and tags combine with product names, flavor, country and colle
         "laphroaig-10-cask-strength-batch-17",
         "laphroaig-10-cask-strength-green-stripe",
         "laphroaig-10-cask-strength-red-stripe",
+        "laphroaig-12-feis-ile-2006-john-campbell",
+        "laphroaig-13-feis-ile-2005-228",
         "laphroaig-17-feis-ile-2004-4299",
+        "laphroaig-17-feis-ile-2007",
         "laphroaig-2012-feis-ile-2026-802",
         "laphroaig-21-heathrow-terminal-5-2008",
         "laphroaig-25-cask-strength-2008",
@@ -101,6 +104,7 @@ test("CS searches and tags combine with product names, flavor, country and colle
         "laphroaig-cairdeas-2021-px",
         "laphroaig-cairdeas-2025-lore-cask-strength",
         "laphroaig-cairdeas-2026-french-oak",
+        "laphroaig-dl-xop-18-sea-dragon",
         "laphroaig-dt-single-cask-2011-12-56409",
         "laphroaig-elements-l2-0",
         "laphroaig-elements-l3-0",
@@ -114,6 +118,7 @@ test("CS searches and tags combine with product names, flavor, country and colle
         "laphroaig-kirsch-50th-px-156",
         "laphroaig-signatory-1998-16-700389",
         "laphroaig-signatory-2000-25-4078",
+        "laphroaig-tws-2013-12-madeira-1328",
       ],
     );
   const expected = whiskies.filter(

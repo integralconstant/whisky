@@ -1,0 +1,292 @@
+{
+  "checkedAt": "2026-12-03T12:29:40.470Z",
+  "status": "integrated-verified",
+  "existingEntriesPreserved": 575,
+  "currentCount": 606,
+  "laphroaigCount": 151,
+  "duplicateCheck": "Existing catalog records retain their values. Each addition was checked for unique IDs, normalized Korean/English names, expression/cask/volume identity and separate photo files.",
+  "supplementarySources": {
+    "laphroaig-friendship-cask-3": [
+      "https://www.laphroaig.com/en-gb/whiskies/friendship-single-cask-3-last-of-three"
+    ],
+    "laphroaig-31-1974-sherry": [
+      "https://www.whiskyfun.com/archivefebruary15-1-Ardbeg-Laphroaig-Caol-Ila-Lagavulin-Bowmore-Bunnahabhain.html"
+    ],
+    "laphroaig-40-1960-vintage-reserve": [
+      "https://scotchwhisky.com/whisky-reviews/old-rare/22111/rare-batch-54/"
+    ],
+    "laphroaig-17-feis-ile-2004-4299": [
+      "https://www.scotchwhiskyauctions.com/auctions/46-the-18th-auction/7013-laphroaig-17-feis-ile-2004-signed/"
+    ],
+    "laphroaig-2012-feis-ile-2026-802": [
+      "https://whiskyinternationalonline.com/collections/whisky-by-age/products/laphroaig-2012-13-year-old-cask-802-feis-ile-release-58-8"
+    ],
+    "laphroaig-vintage-1976-750": [
+      "https://www.whiskynotes.be/2013/laphroaig/laphroaig-1976/"
+    ],
+    "laphroaig-vintage-1977-750": [
+      "https://www.oldandrarewhisky.co.uk/products/laphroaig-1977-vintage-single-malt-scotch-whisky-75cl-43-abv"
+    ],
+    "laphroaig-capsule-40-2025": [
+      "https://www.sothebys.com/en/buy/auction/2025/distillers-one-of-one-2025-l25712-2/laphroaig-capsule-40-year-old-1-bottle-1-5l-1"
+    ],
+    "laphroaig-kirsch-50th-px-156": [
+      "https://kirschwhisky.de/2026-12-01-newsletter"
+    ],
+    "laphroaig-11-oloroso-sherry-700": [
+      "https://www.reddit.com/r/whiskey/comments/1xz2u3w/review_laphroaig_11_years_old_limited_edition/"
+    ],
+    "laphroaig-cairdeas-2008-30": [
+      "https://www.whiskyfun.com/archiveoctober08-1.html"
+    ],
+    "laphroaig-cairdeas-2017-15": [
+      "https://www.talkingaboutwhisky.de/2017/11/30/quick-notes-laphroaig-cairdeas-15-jahre/"
+    ],
+    "laphroaig-20-double-cask-paris-2010": [
+      "https://www.whiskyfun.com/archivemay11-1.html",
+      "https://whiskymag.com/articles/reaching-madrid/"
+    ],
+    "laphroaig-21-heathrow-terminal-5-2008": [
+      "https://www.whiskyfun.com/archivedecember08-3.html"
+    ],
+    "laphroaig-dt-octave-2011-13-5642819": [
+      "https://gall.dcinside.com/mgallery/board/view/?id=whiskey&no=1713196"
+    ],
+    "laphroaig-dt-octave-2011-14-korea": [
+      "https://thebottleskorea.com/singlemalt/?idx=1623"
+    ],
+    "laphroaig-samaroli-1997-magnifico-3324-daldal": [
+      "https://samaroli.com/products/1997-laphroaig-magnifico",
+      "https://daldalwhisky.com/product/detail.html?product_no=86"
+    ]
+  },
+  "priceExclusion": "Dailyshot 30379 seller item 619116 explicitly offers a 14-year bottle and was excluded from the 13-year average. Prices represent domestic sellers included in the audited snapshot.",
+  "entries": [
+    {
+      "id": "laphroaig-friendship-cask-3",
+      "name": "Laphroaig Friendship Cask 3 12 Year Old Cask 823 700ml",
+      "source": "https://www.laphroaig.com/en-gb/whiskies/friendship-single-cask-3-last-of-three",
+      "photo": "/images/whisky-laphroaig-friendship-cask-3.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-10-cask-strength-green-stripe",
+      "name": "Laphroaig 10 Year Old Cask Strength Green Stripe 57.3% 700ml",
+      "source": "https://scotchwhisky.com/whisky-reviews/old-rare/13087/rare-batch-18/",
+      "photo": "/images/whisky-laphroaig-10-cask-strength-green-stripe.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-10-cask-strength-red-stripe",
+      "name": "Laphroaig 10 Year Old Cask Strength Red Stripe 55.7% 700ml",
+      "source": "https://www.whiskyfun.com/archivenovember23-2-Laphroaig-Talisker.html",
+      "photo": "/images/whisky-laphroaig-10-cask-strength-red-stripe.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-25-cask-strength-2012",
+      "name": "Laphroaig 25 Year Old Cask Strength 2012 Edition 46.7% 700ml",
+      "source": "https://www.meleklerinpayi.com/maltin-gunu-laphroaig-dikey-tadimi/",
+      "photo": "/images/whisky-laphroaig-25-cask-strength-2012.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-31-1974-sherry",
+      "name": "Laphroaig 31 Year Old 1974 Sherry Cask 2005 700ml",
+      "source": "https://www.whisky.fr/en/laphroaig-31-ans-1974-sherry-cask-of.html",
+      "photo": "/images/whisky-laphroaig-31-1974-sherry.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-40-1960-vintage-reserve",
+      "name": "Laphroaig 40 Year Old 1960 Vintage Reserve 2001 700ml",
+      "source": "https://allieddomecq.co.uk/latest-news/news.asp?index=220",
+      "photo": "/images/whisky-laphroaig-40-1960-vintage-reserve.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-27-1980-sherry",
+      "name": "Laphroaig 27 Year Old 1980 Oloroso Sherry Cask 2007 700ml",
+      "source": "https://www.thewhiskyexchange.com/p/7223/laphroaig-1980-27-year-old-sherry-cask",
+      "photo": "/images/whisky-laphroaig-27-1980-sherry.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-17-feis-ile-2004-4299",
+      "name": "Laphroaig 17 Year Old 1987 Feis Ile 2004 Cask 4299 700ml",
+      "source": "https://www.whiskyfun.com/ArchiveJune04.html",
+      "photo": "/images/whisky-laphroaig-17-feis-ile-2004-4299.jpg",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-2012-feis-ile-2026-802",
+      "name": "Laphroaig 2012 Feis Ile 2026 Single Cask 802 700ml",
+      "source": "https://twowhiskybros.co.uk/blogs/blog/lagavulin-14yo-feis-ile-2026-laphroaig-13yo-2012-cask-802-feis-ile-2026",
+      "photo": "/images/whisky-laphroaig-2012-feis-ile-2026-802.jpg",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-2011-team-2026-5943",
+      "name": "Laphroaig 2011 Team Release 2/2026 Amontillado Cask 5943 700ml",
+      "source": "https://www.theraremalt.com/products/laphroaig-14-year-old-2011-amontillado-selected-by-laphroaig-team-cask-5943",
+      "photo": "/images/whisky-laphroaig-2011-team-2026-5943.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-25-allen-chen-5124",
+      "name": "Laphroaig 25 Year Old 2017 Allen Chen Selection Cask 5124 700ml",
+      "source": "https://www.whiskyfun.com/2018/We-need-Laphroaig.html",
+      "photo": "/images/whisky-laphroaig-25-allen-chen-5124.jpg",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-vintage-1976-750",
+      "name": "Laphroaig Vintage 1976 750ml",
+      "source": "https://whisky.auction/auctions/lot/219776/laphroaig-1976",
+      "photo": "/images/whisky-laphroaig-vintage-1976-750.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-vintage-1977-750",
+      "name": "Laphroaig Vintage 1977 750ml",
+      "source": "https://www.thewhiskyexchange.com/p/3404/laphroaig-1977-bot1995",
+      "photo": "/images/whisky-laphroaig-vintage-1977-750.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-27-1981-sherry",
+      "name": "Laphroaig 1981 27 Year Old Oloroso Sherry Cask 700ml",
+      "source": "https://www.whisky.fr/en/laphroaig-27-year-old-1981-1.html",
+      "photo": "/images/whisky-laphroaig-27-1981-sherry.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-capsule-40-2025",
+      "name": "Laphroaig Capsule 40 Year Old 2025 1.5L",
+      "source": "https://www.suntoryglobalspirits.com/news/laphroaigr-capsule-sells-record-breaking-ps125000-distillers-one-one-auction",
+      "photo": "/images/whisky-laphroaig-capsule-40-2025.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-kirsch-50th-px-156",
+      "name": "Laphroaig Kirsch Import 50th Anniversary First Fill PX Sherry Single Cask 156 700ml",
+      "source": "https://kirschwhisky.de/laphroaig-1st-fill-px-sherry-single-cask-156-50th-anniversary-kirsch-import-124136",
+      "photo": "/images/whisky-laphroaig-kirsch-50th-px-156.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-kirsch-50th-bourbon-611542",
+      "name": "Laphroaig Kirsch Import 50th Anniversary Bourbon Single Cask 611542 700ml",
+      "source": "https://www.homeofmalts.com/29594/laphroaig-bourbon-single-cask-611542-50th-anniversary-kirsch-import",
+      "photo": "/images/whisky-laphroaig-kirsch-50th-bourbon-611542.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-11-oloroso-sherry-700",
+      "name": "Laphroaig 11 Year Old Oloroso Sherry Cask Finish Limited Edition 700ml",
+      "source": "https://www.totalwine.com/spirits/scotch/laphroaig-11-year-oloroso-sherry-cask-single-malt-scotch-whisky/p/2126286897",
+      "photo": "/images/whisky-laphroaig-11-oloroso-sherry-700.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-cairdeas-2008-30",
+      "name": "Laphroaig Cairdeas 2008 30 Year Old 700ml",
+      "source": "https://whisky.auction/auctions/lot/94973/laphroaig-cairdeas-30-year-old",
+      "photo": "/images/whisky-laphroaig-cairdeas-2008-30.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-cairdeas-2017-15",
+      "name": "Laphroaig Cairdeas 2017 15 Year Old 700ml",
+      "source": "https://www.australianwhiskyauctions.com.au/lot-401185/laphroaig-cairdeas-15-year-old",
+      "photo": "/images/whisky-laphroaig-cairdeas-2017-15.png",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-20-double-cask-paris-2010",
+      "name": "Laphroaig 20 Year Old Double Cask Paris Duty Free 2010 700ml",
+      "source": "https://hedonism.co.uk/products/laphroaig-20-year-old-double-cask-paris-duty-free-c-2010",
+      "photo": "/images/whisky-laphroaig-20-double-cask-paris-2010.avif",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-21-heathrow-terminal-5-2008",
+      "name": "Laphroaig 21 Year Old Cask Strength Heathrow Terminal 5 2008 700ml",
+      "source": "https://live.whisky-onlineauctions.com/pages/product-history-page?mproduct=laphroaig-21-year-old-heathrow-t5-opening-2008&mproductId=6920011579556",
+      "photo": "/images/whisky-laphroaig-21-heathrow-terminal-5-2008.avif",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-dt-octave-2011-13-5642819",
+      "name": "Duncan Taylor Octave Laphroaig 2011 13 Year Old Cask 5642819 700ml",
+      "source": "https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-13-year-old-2011-cask-5642819-the-octave-duncan-taylor-whisky/",
+      "photo": "/images/whisky-laphroaig-dt-octave-2011-13-5642819.webp",
+      "dailyshot": "priced",
+      "averageKrw": 440714,
+      "offers": 7,
+      "productUrl": "https://dailyshot.co/m/item/30379?item=638668&seller=15845"
+    },
+    {
+      "id": "laphroaig-dt-octave-2011-14-korea",
+      "name": "Duncan Taylor Octave 2011 Laphroaig 14yo Oloroso Octave Cask Finish 700ml",
+      "source": "https://dailyshot.co/m/item/31974",
+      "photo": "/images/whisky-laphroaig-dt-octave-2011-14-korea.webp",
+      "dailyshot": "priced",
+      "averageKrw": 381000,
+      "offers": 14,
+      "productUrl": "https://dailyshot.co/m/item/31974?item=619716&seller=15894"
+    },
+    {
+      "id": "laphroaig-dt-octave-2011-14-5642769",
+      "name": "Duncan Taylor Octave Laphroaig 2011 14 Year Old Cask 5642769 700ml",
+      "source": "https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-14-year-old-2011-cask-5642769-the-octave-duncan-taylor-whisky/",
+      "photo": "/images/whisky-laphroaig-dt-octave-2011-14-5642769.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-dt-single-cask-2011-12-56409",
+      "name": "Duncan Taylor Laphroaig 2011 12 Year Old Single Cask 56409 700ml",
+      "source": "https://www.99bottlesco.com/en/DUNCAN-TAYLOR-3/SCOTLAND-DUNCAN-TAYLOR-2011-LAPHROAIG-54-4.html",
+      "photo": "/images/whisky-laphroaig-dt-single-cask-2011-12-56409.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-signatory-1998-16-700389",
+      "name": "Signatory Vintage Laphroaig 1998 16 Year Old Cask 700389 700ml",
+      "source": "https://www.thewhiskyexchange.com/p/29109/laphroaig-1998-16-year-old-signatory-for-the-whisky-exchange",
+      "photo": "/images/whisky-laphroaig-signatory-1998-16-700389.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-signatory-2000-25-4078",
+      "name": "Signatory Vintage Laphroaig 2000 25 Year Old Symington's Choice Cask 4078 700ml",
+      "source": "https://www.whisky.sg/product/laphroaig-25-ans-2000-4078-symingtons-choice-signatory-vintage/",
+      "photo": "/images/whisky-laphroaig-signatory-2000-25-4078.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-signatory-2016-10-ucf",
+      "name": "Signatory Vintage Laphroaig 2016 10 Year Old Un-Chillfiltered Collection 700ml",
+      "source": "https://www.whisky-online.com/products/laphroaig-2016-2026-10-year-old-signatory-vintage-un-chillfiltered-collection",
+      "photo": "/images/whisky-laphroaig-signatory-2016-10-ucf.avif",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-cadenhead-2015-10-original",
+      "name": "Cadenhead Laphroaig 2015 10 Year Old Original Collection 700ml",
+      "source": "https://www.cadenhead.scot/product/laphroaig-10yo-46-abv-70cl-single-malt-whisky/",
+      "photo": "/images/whisky-laphroaig-cadenhead-2015-10-original.webp",
+      "dailyshot": "no-exact-match"
+    },
+    {
+      "id": "laphroaig-samaroli-1997-magnifico-3324-daldal",
+      "name": "Samaroli 1997 Laphroaig 25 Year Old Magnifico DalDal Private Edition Cask 3324 700ml",
+      "source": "https://dailyshot.co/m/item/10369",
+      "photo": "/images/whisky-laphroaig-samaroli-1997-magnifico-3324-daldal.webp",
+      "dailyshot": "priced",
+      "averageKrw": 7833333,
+      "offers": 6,
+      "productUrl": "https://dailyshot.co/m/item/10369?item=235465&seller=16597"
+    }
+  ]
+}

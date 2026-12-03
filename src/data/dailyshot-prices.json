@@ -80444,6 +80444,48 @@
       }
     ]
   },
+  "laphroaig-samaroli-1997-magnifico-3324-daldal": {
+    "average": 7833333,
+    "currency": "KRW",
+    "volumeMl": 700,
+    "sampleCount": 6,
+    "min": 5900000,
+    "max": 8800000,
+    "checkedAt": "2026-12-03T12:29:14.383Z",
+    "sourceUrl": "https://dailyshot.co/m/items/498567/sellers",
+    "offers": [
+      {
+        "price": 5900000,
+        "url": "https://dailyshot.co/m/item/10369?item=235465&seller=16597",
+        "seller": "주류상회Be 동탄점"
+      },
+      {
+        "price": 5900000,
+        "url": "https://dailyshot.co/m/item/10369?item=653912&seller=43611",
+        "seller": "주류상회Be 이천하이닉스점"
+      },
+      {
+        "price": 8800000,
+        "url": "https://dailyshot.co/m/item/10369?item=498567&seller=52057",
+        "seller": "달달위스키 서대문점"
+      },
+      {
+        "price": 8800000,
+        "url": "https://dailyshot.co/m/item/10369?item=41192&seller=41",
+        "seller": "케이바"
+      },
+      {
+        "price": 8800000,
+        "url": "https://dailyshot.co/m/item/10369?item=298088&seller=38615",
+        "seller": "달달위스키 당산점"
+      },
+      {
+        "price": 8800000,
+        "url": "https://dailyshot.co/m/item/10369?item=388037&seller=42628",
+        "seller": "달달위스키 연신내점"
+      }
+    ]
+  },
   "laphroaig-select-750": {
     "average": 82125,
     "currency": "KRW",

@@ -5,8 +5,8 @@
   "purpose": "Finish the Laphroaig catalogue, including identifiable releases and batches, before starting another distillery. This inventory is research evidence, not runtime catalogue data.",
   "coverageWarning": "Official online ranges are incomplete historical inventories. Do not infer that missing years, discontinued bottlings, single casks or independent bottlings do not exist. Retail offers, photos and tasting information still require release-specific verification before runtime integration.",
   "runtimeSnapshot": {
-    "checkedAt": "2026-12-01T02:56:31.718Z",
-    "rawCount": 120,
+    "checkedAt": "2026-12-03T12:29:40.470Z",
+    "rawCount": 151,
     "expressions": [
       "Laphroaig 10 Year Old",
       "Laphroaig Quarter Cask",
@@ -127,9 +127,40 @@
       "Laphroaig 34 Year Old Ian Hunter Book 4 Malt Master 750ml",
       "Laphroaig 34 Year Old Ian Hunter Book 5 Enduring Spirit 750ml",
       "Laphroaig 10 Year Old 40% 1L",
-      "Laphroaig QA Cask 1L"
+      "Laphroaig QA Cask 1L",
+      "Laphroaig Friendship Cask 3 12 Year Old Cask 823 700ml",
+      "Laphroaig 10 Year Old Cask Strength Green Stripe 57.3% 700ml",
+      "Laphroaig 10 Year Old Cask Strength Red Stripe 55.7% 700ml",
+      "Laphroaig 25 Year Old Cask Strength 2012 Edition 46.7% 700ml",
+      "Laphroaig 31 Year Old 1974 Sherry Cask 2005 700ml",
+      "Laphroaig 40 Year Old 1960 Vintage Reserve 2001 700ml",
+      "Laphroaig 27 Year Old 1980 Oloroso Sherry Cask 2007 700ml",
+      "Laphroaig 17 Year Old 1987 Feis Ile 2004 Cask 4299 700ml",
+      "Laphroaig 2012 Feis Ile 2026 Single Cask 802 700ml",
+      "Laphroaig 2011 Team Release 2/2026 Amontillado Cask 5943 700ml",
+      "Laphroaig 25 Year Old 2017 Allen Chen Selection Cask 5124 700ml",
+      "Laphroaig Vintage 1976 750ml",
+      "Laphroaig Vintage 1977 750ml",
+      "Laphroaig 1981 27 Year Old Oloroso Sherry Cask 700ml",
+      "Laphroaig Capsule 40 Year Old 2025 1.5L",
+      "Laphroaig Kirsch Import 50th Anniversary First Fill PX Sherry Single Cask 156 700ml",
+      "Laphroaig Kirsch Import 50th Anniversary Bourbon Single Cask 611542 700ml",
+      "Laphroaig 11 Year Old Oloroso Sherry Cask Finish Limited Edition 700ml",
+      "Laphroaig Cairdeas 2008 30 Year Old 700ml",
+      "Laphroaig Cairdeas 2017 15 Year Old 700ml",
+      "Laphroaig 20 Year Old Double Cask Paris Duty Free 2010 700ml",
+      "Laphroaig 21 Year Old Cask Strength Heathrow Terminal 5 2008 700ml",
+      "Duncan Taylor Octave Laphroaig 2011 13 Year Old Cask 5642819 700ml",
+      "Duncan Taylor Octave 2011 Laphroaig 14yo Oloroso Octave Cask Finish 700ml",
+      "Duncan Taylor Octave Laphroaig 2011 14 Year Old Cask 5642769 700ml",
+      "Duncan Taylor Laphroaig 2011 12 Year Old Single Cask 56409 700ml",
+      "Signatory Vintage Laphroaig 1998 16 Year Old Cask 700389 700ml",
+      "Signatory Vintage Laphroaig 2000 25 Year Old Symington's Choice Cask 4078 700ml",
+      "Signatory Vintage Laphroaig 2016 10 Year Old Un-Chillfiltered Collection 700ml",
+      "Cadenhead Laphroaig 2015 10 Year Old Original Collection 700ml",
+      "Samaroli 1997 Laphroaig 25 Year Old Magnifico DalDal Private Edition Cask 3324 700ml"
     ],
-    "note": "Includes November 9 additions. Register all identifiable expressions with real photographs, including products absent from Dailyshot; show Dailyshot prices only when verified. Inventory remains in progress."
+    "note": "Includes the December 2026 additions. Record verified releases with real photographs and include Dailyshot prices when the expression and bottle specification agree."
   },
   "sourceIndexes": [
     "https://www.laphroaig.com/whiskies",
@@ -1015,25 +1046,202 @@
       "status": "integrated",
       "runtimeId": "laphroaig-10-40-1l",
       "integrationRecord": "laphroaig-10-1l-integration.json"
+    },
+    {
+      "name": "Laphroaig Friendship Cask 3 12 Year Old Cask 823 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-friendship-cask-3",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 10 Year Old Cask Strength Green Stripe 57.3% 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-10-cask-strength-green-stripe",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 10 Year Old Cask Strength Red Stripe 55.7% 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-10-cask-strength-red-stripe",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 25 Year Old Cask Strength 2012 Edition 46.7% 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-25-cask-strength-2012",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 31 Year Old 1974 Sherry Cask 2005 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-31-1974-sherry",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 40 Year Old 1960 Vintage Reserve 2001 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-40-1960-vintage-reserve",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 27 Year Old 1980 Oloroso Sherry Cask 2007 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-27-1980-sherry",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 17 Year Old 1987 Feis Ile 2004 Cask 4299 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-17-feis-ile-2004-4299",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 2012 Feis Ile 2026 Single Cask 802 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-2012-feis-ile-2026-802",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 2011 Team Release 2/2026 Amontillado Cask 5943 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-2011-team-2026-5943",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 25 Year Old 2017 Allen Chen Selection Cask 5124 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-25-allen-chen-5124",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Vintage 1976 750ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-vintage-1976-750",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Vintage 1977 750ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-vintage-1977-750",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 1981 27 Year Old Oloroso Sherry Cask 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-27-1981-sherry",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Capsule 40 Year Old 2025 1.5L",
+      "status": "integrated",
+      "runtimeId": "laphroaig-capsule-40-2025",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Kirsch Import 50th Anniversary First Fill PX Sherry Single Cask 156 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-kirsch-50th-px-156",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Kirsch Import 50th Anniversary Bourbon Single Cask 611542 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-kirsch-50th-bourbon-611542",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 11 Year Old Oloroso Sherry Cask Finish Limited Edition 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-11-oloroso-sherry-700",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Cairdeas 2008 30 Year Old 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-cairdeas-2008-30",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig Cairdeas 2017 15 Year Old 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-cairdeas-2017-15",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 20 Year Old Double Cask Paris Duty Free 2010 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-20-double-cask-paris-2010",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Laphroaig 21 Year Old Cask Strength Heathrow Terminal 5 2008 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-21-heathrow-terminal-5-2008",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Duncan Taylor Octave Laphroaig 2011 13 Year Old Cask 5642819 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-dt-octave-2011-13-5642819",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Duncan Taylor Octave 2011 Laphroaig 14yo Oloroso Octave Cask Finish 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-dt-octave-2011-14-korea",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Duncan Taylor Octave Laphroaig 2011 14 Year Old Cask 5642769 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-dt-octave-2011-14-5642769",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Duncan Taylor Laphroaig 2011 12 Year Old Single Cask 56409 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-dt-single-cask-2011-12-56409",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Signatory Vintage Laphroaig 1998 16 Year Old Cask 700389 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-signatory-1998-16-700389",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Signatory Vintage Laphroaig 2000 25 Year Old Symington's Choice Cask 4078 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-signatory-2000-25-4078",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Signatory Vintage Laphroaig 2016 10 Year Old Un-Chillfiltered Collection 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-signatory-2016-10-ucf",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Cadenhead Laphroaig 2015 10 Year Old Original Collection 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-cadenhead-2015-10-original",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
+    },
+    {
+      "name": "Samaroli 1997 Laphroaig 25 Year Old Magnifico DalDal Private Edition Cask 3324 700ml",
+      "status": "integrated",
+      "runtimeId": "laphroaig-samaroli-1997-magnifico-3324-daldal",
+      "integrationRecord": "laphroaig-dec-2026-integration.json"
     }
   ],
   "unresolvedResearchScopes": [
     "10 Year Old Cask Strength releases after17, market-specific ABV variants (including reported Batch002 at56.3% and Batch004 at58.6%), and older unnumbered bottlings. Standard verified batches1–17 are integrated; verify each variant separately before using its notes, photos or prices.",
-    "Cairdeas releases 2008 through 2018, including any age-stated or anniversary variants; verify each release, never synthesize missing years.",
-    "15 Year Old current relaunch versus older bottlings, 18 Year Old and discontinued core expressions such as Triple Wood.",
-    "Elements numbered releases, Friendship Cask single casks, Warehouse 1 exclusives and distillery exclusives.",
+    "Cairdeas annual releases 2008 through 2026 plus 2008 30-year and 2017 15-year releases are integrated. Review additional distinct casks, age-stated and market variants.",
+    "Verify uncatalogued versions of 15 Year Old, 18 Year Old and discontinued core expressions such as Triple Wood.",
+    "Elements numbered releases and Friendship Cask 1–3 are integrated. Review further Warehouse 1 exclusives and distillery releases.",
     "25 Year Old Cask Strength annual editions and other rare ages, Ian Hunter books, Strong Characters chapters and historic official bottlings.",
     "Independent bottlings with explicit Laphroaig attribution; establish producer or bottler evidence and cask identifiers. Secret Islay origin is insufficient."
   ],
-  "announcedButNotVerifiedReleased": [
-    {
-      "name": "Friendship Cask #3",
-      "status": "announced-no-product-facts-yet",
-      "sources": [
-        "https://www.laphroaig.com/en-gb/whiskies/friendship-cask-2"
-      ],
-      "evidence": "Producer says two down, one to go. Do not create an invented release record from the future announcement."
-    }
-  ],
-  "lastCatalogAudit": "2026-11-11"
+  "announcedButNotVerifiedReleased": [],
+  "lastCatalogAudit": "2026-12-03"
 }
